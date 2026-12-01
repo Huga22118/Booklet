@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Faktur Pesanan ' . $order->order_number . ' - BookStore')
+@section('title', 'Faktur Pesanan ' . $order->order_number . ' - Booklet')
 
 @section('content')
 <div class="container py-4">
@@ -24,7 +24,7 @@
             <div class="col-md-6">
                 <div class="d-flex align-items-center gap-2 mb-2">
                     <i class="bi bi-book-half fs-2 text-primary"></i>
-                    <h3 class="fw-bold mb-0">BookStore</h3>
+                    <h3 class="fw-bold mb-0">Booklet</h3>
                 </div>
                 <p class="text-muted small mb-0">
                     Platform Pembelian Buku Terpercaya<br>

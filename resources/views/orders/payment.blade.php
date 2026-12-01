@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pembayaran Pesanan ' . $order->order_number . ' - BookStore')
+@section('title', 'Pembayaran Pesanan ' . $order->order_number . ' - Booklet')
 
 @section('content')
 <div class="container py-4">
@@ -69,7 +69,7 @@
                                         <span class="fw-bold text-danger fs-5">QRIS</span>
                                         <span class="text-muted small" style="font-size: 0.75rem;">STANDAR NASIONAL</span>
                                     </div>
-                                    <div class="small fw-semibold text-dark mb-2">BookStore Official Store</div>
+                                    <div class="small fw-semibold text-dark mb-2">Booklet Official Store</div>
                                     
                                     <!-- QR Code SVG Representation -->
                                     <div class="p-2 bg-light rounded d-flex justify-content-center">

@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Hubungi Admin (Contact Us) - BookStore')
+@section('title', 'Hubungi Admin (Contact Us) - Booklet')
 
 @section('content')
 <div class="container py-4">
@@ -19,8 +19,8 @@
                 <div class="card-body p-4">
                     <h5 class="fw-bold mb-3"><i class="bi bi-geo-alt-fill text-primary me-2"></i> Kantor Operasional</h5>
                     <p class="text-muted small">
-                        <strong>BookStore Indonesia</strong><br>
-                        Jl. MT. Haryono Kavling 52, Graha BookStore<br>
+                        <strong>Booklet Indonesia</strong><br>
+                        Jl. MT. Haryono Kavling 52, Graha Booklet<br>
                         Jakarta Selatan, DKI Jakarta 12770
                     </p>
 

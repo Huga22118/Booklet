@@ -137,7 +137,7 @@ class AuthController extends Controller
         Auth::login($user);
         $request->session()->regenerate();
 
-        return redirect()->route('home')->with('success', 'Pendaftaran akun berhasil! Selamat datang di BookStore.');
+        return redirect()->route('home')->with('success', 'Pendaftaran akun berhasil! Selamat datang di Booklet.');
     }
 
     /**

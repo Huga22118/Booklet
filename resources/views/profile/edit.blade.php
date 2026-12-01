@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Profil Saya & Pengaturan Akun - BookStore')
+@section('title', 'Profil Saya & Pengaturan Akun - Booklet')
 
 @section('content')
 <div class="container py-4">

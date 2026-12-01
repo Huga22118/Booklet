@@ -1,12 +1,12 @@
 @extends('layouts.admin')
 
-@section('title', 'List Pengguna Terdaftar - BookStore')
+@section('title', 'List Pengguna Terdaftar - Booklet')
 
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-4">
     <div>
         <h3 class="fw-bold mb-0">List User yang Sudah Terdaftar</h3>
-        <p class="text-muted small mb-0">Daftar seluruh akun pengguna dan hak akses di aplikasi BookStore</p>
+        <p class="text-muted small mb-0">Daftar seluruh akun pengguna dan hak akses di aplikasi Booklet</p>
     </div>
 </div>
 

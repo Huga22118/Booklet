@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'List Pesanan User - BookStore')
+@section('title', 'List Pesanan User - Booklet')
 
 @section('content')
 <div class="d-flex justify-content-between align-items-center mb-4">

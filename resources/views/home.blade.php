@@ -1,18 +1,18 @@
 @extends('layouts.app')
 
-@section('title', 'Katalog Buku - Toko Buku Online BookStore')
+@section('title', 'Katalog Buku - Toko Buku Online Booklet')
 
 @section('content')
 <div class="container">
     <!-- Banner Selamat Datang Toko Buku -->
-    <div class="card border-0 text-white rounded-3 shadow-sm mb-3 mb-md-4 overflow-hidden" style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);">
+    <div class="card home-hero border-0 text-white rounded-3 shadow-sm mb-3 mb-md-4 overflow-hidden">
         <div class="card-body p-3 p-md-5">
             <div class="row align-items-center">
                 <div class="col-lg-8">
                     <span class="badge bg-warning text-dark px-2 px-md-3 py-1 py-md-2 fw-bold text-uppercase mb-2" style="font-size: 0.75rem;">
                         <i class="bi bi-shop me-1"></i> Toko Buku Online Resmi
                     </span>
-                    <h1 class="fs-2 fs-md-1 fw-bold mb-2">Selamat Datang di BookStore</h1>
+                    <h1 class="fs-2 fs-md-1 fw-bold mb-2">Selamat Datang di Booklet</h1>
                     <p class="lead fs-6 mb-3 opacity-90">Beli buku fisik original favorit Anda secara online dengan metode mudah <strong>Payment at Delivery (COD)</strong>.</p>
                     <div class="d-flex flex-wrap gap-2 text-white small" style="font-size: 0.8rem;">
                         <span><i class="bi bi-patch-check-fill text-warning me-1"></i> 100% Koleksi Asli</span>

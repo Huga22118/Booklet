@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Detail Pesanan ' . $order->order_number . ' - BookStore')
+@section('title', 'Detail Pesanan ' . $order->order_number . ' - Booklet')
 
 @section('content')
 <div class="mb-4">

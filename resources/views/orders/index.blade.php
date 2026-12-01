@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Riwayat Pesanan Saya - BookStore')
+@section('title', 'Riwayat Pesanan Saya - Booklet')
 
 @section('content')
 <div class="container py-4">
@@ -93,7 +93,7 @@
             <div class="card-body">
                 <i class="bi bi-bag-x text-muted" style="font-size: 4rem;"></i>
                 <h4 class="fw-bold mt-3">Belum Ada Riwayat Pesanan</h4>
-                <p class="text-muted small">Anda belum pernah melakukan pemesanan buku di BookStore.</p>
+                <p class="text-muted small">Anda belum pernah melakukan pemesanan buku di Booklet.</p>
                 <a href="{{ route('home') }}" class="btn btn-primary px-4 mt-2">Mulai Belanja</a>
             </div>
         </div>

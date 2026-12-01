@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', $book->title . ' - Toko Buku BookStore')
+@section('title', $book->title . ' - Toko Buku Booklet')
 
 @section('content')
 <div class="container py-3">

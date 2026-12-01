@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Edit Data Buku - BookStore')
+@section('title', 'Edit Data Buku - Booklet')
 
 @section('content')
 <div class="mb-4">

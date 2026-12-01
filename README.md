@@ -1,100 +1,72 @@
-# 📚 Toko Buku Online (BookStore) - Uji Sertifikasi Kompetensi (USK)
+<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-Aplikasi web Toko Buku Online modern, responsif, dan lengkap yang dibangun menggunakan framework **Laravel** dan **Bootstrap 5**, dirancang khusus untuk memenuhi seluruh butir penilaian dan rubrik **Uji Sertifikasi Kompetensi (USK) Skema Web Developer**.
+<p align="center">
+<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
+<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+</p>
 
----
 
-## 🚀 Fitur Utama Sistem
+![previewimage](mainimage.png)
 
-### 👤 Pengguna (User / Customer)
-- **Katalog Buku & Pagination**: Menampilkan daftar koleksi buku secara terstruktur per 6 buku per halaman.
-- **Pencarian & Filter**: Pencarian berdasarkan judul buku, penulis, penerbit, serta filter kategori dan rentang harga.
-- **Keranjang Belanja Interaktif**: 
-  - Stepper penambahan dan pengurangan kuantitas yang aman (anti-input huruf).
-  - Checkbox pilihan buku (Pilih Semua & per item).
-  - Kalkulasi subtotal & total tagihan otomatis secara real-time.
-- **Checkout & Pembayaran**: Formulir pemesanan lengkap mendukung metode pembayaran COD (Cash on Delivery) dan Transfer.
-- **Riwayat Pesanan**: Melihat status pemesanan buku secara berkala.
-- **Hubungi Kami (Kontak)**: Kirim pesan langsung ke administrator.
 
-### 🛡️ Administrator (Admin)
-- **Dashboard Statistik**: Ringkasan data pesanan, jumlah buku, dan pengguna.
-- **Kelola Kategori**: CRUD kategori buku dengan validasi judul (10-20 karakter) dan deskripsi (50-100 karakter).
-- **Kelola Buku**: Tambah, edit, dan hapus katalog buku lengkap dengan upload sampul dan proteksi transaksi aktif.
-- **Kelola Pesanan**: Pemantauan pesanan pelanggan, verifikasi status pembayaran, dan pengiriman.
-- **Manajemen Pengguna**: Pemantauan data pengguna terdaftar.
-- **Kotak Pesan Masuk**: Menjawab aspirasi atau pertanyaan dari pelanggan.
+## Cara Instalasi
+1. Clone repository ini.
+2. Copy file `.env.example` menjadi `.env` dan sesuaikan konfigurasi database.
+3. Jalankan `composer install` dan `npm install`.
+4. Jalankan `php artisan key:generate`.
+5. Jalankan migrasi dan seeder: 
+   php artisan migrate --seed
+6. Jalankan `php artisan storage:link`.
 
----
+## About Laravel
 
-## 🎨 Desain Antarmuka (Figma vs Realisasi Web)
+Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-Berikut adalah perbandingan hasil rancangan UI/UX pada **Figma** dan hasil implementasi fungsional pada **Aplikasi Web**:
+- [Simple, fast routing engine](https://laravel.com/docs/routing).
+- [Powerful dependency injection container](https://laravel.com/docs/container).
+- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
+- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
+- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
+- [Robust background job processing](https://laravel.com/docs/queues).
+- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
 
-### 1. Antarmuka Sisi Pengguna (User / Customer)
+Laravel is accessible, powerful, and provides tools required for large, robust applications.
 
-| Halaman | Desain Figma | Realisasi Web |
-| :--- | :---: | :---: |
-| **Registrasi Akun** | ![Figma Regist](screenshots/FIGMA/USER/User%20-%20Regist.png) | ![Web Regist](screenshots/WEB/USER/User%20-%20Regist.png) |
-| **Login Akun** | ![Figma Login](screenshots/FIGMA/USER/User%20-%20Login.png) | ![Web Login](screenshots/WEB/USER/User%20-%20Login.png) |
-| **Katalog & Pencarian** | ![Figma Pencarian](screenshots/FIGMA/USER/User%20-%20Pencarian.png) | ![Web Pencarian](screenshots/WEB/USER/User%20-%20Pencarian.png) |
-| **Keranjang Belanja** | ![Figma Cart](screenshots/FIGMA/USER/User%20-%20Cart.png) | ![Web Cart](screenshots/WEB/USER/User%20-%20Cart.png) |
-| **Pembayaran / Checkout** | ![Figma Payment](screenshots/FIGMA/USER/User%20-%20Payment.png) | ![Web Payment](screenshots/WEB/USER/User%20-%20Payment.png) |
-| **Kontak Admin** | ![Figma Kontak](screenshots/FIGMA/USER/User%20-%20Kontak%20Admin.png) | ![Web Kontak](screenshots/WEB/USER/User%20-%20Kontak%20Admin.png) |
-| **Tentang Kami (About Us)** | ![Figma About](screenshots/FIGMA/USER/User%20-%20About%20US.png) | ![Web About](screenshots/WEB/USER/User%20-%20About%20US.png) |
+## Learning Laravel
 
----
+Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
 
-### 2. Antarmuka Sisi Administrator (Admin)
+If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
 
-| Modul Admin | Desain Figma | Realisasi Web |
-| :--- | :---: | :---: |
-| **Tambah Buku** | ![Figma Add Buku](screenshots/FIGMA/ADMIN/Admin%20-%20Add%20Buku.png) | ![Web Tambah Buku](screenshots/WEB/ADMIN/Admin%20-%20Tambah%20Buku.png) |
-| **Update / Edit Buku** | ![Figma Update Buku](screenshots/FIGMA/ADMIN/Admin%20-%20Update%20Buku.png) | ![Web Edit Buku](screenshots/WEB/ADMIN/Admin%20-%20Edit%20Buku.png) |
-| **Hapus Buku (Proteksi)** | ![Figma Delete Buku](screenshots/FIGMA/ADMIN/Admin%20-%20Delete%20Buku.png) | ![Web Delete Buku](screenshots/WEB/ADMIN/Admin%20-%20Delete%20Buku.png) |
-| **Tambah Kategori** | ![Figma Add Kategori](screenshots/FIGMA/ADMIN/Admin%20-%20Add%20Kategori.png) | ![Web Tambah Kategori](screenshots/WEB/ADMIN/Admin%20-%20Tambah%20Kategori.png) |
-| **Update Kategori** | ![Figma Update Kategori](screenshots/FIGMA/ADMIN/Admin%20-%20Update%20Kategori.png) | ![Web Edit Kategori](screenshots/WEB/ADMIN/Admin%20-%20Edit%20Kategori.png) |
-| **Hapus Kategori** | ![Figma Delete Kategori](screenshots/FIGMA/ADMIN/Admin%20-%20Delete%20Kategori.png) | ![Web Delete Kategori](screenshots/WEB/ADMIN/Admin%20-%20Delete.png) |
-| **Daftar Pesanan Masuk** | ![Figma List Pesanan](screenshots/FIGMA/ADMIN/Admin%20-%20List%20Pesanan%20.png) | ![Web List Pesanan](screenshots/WEB/ADMIN/Admin%20-%20List%20Pesanan.png) |
-| **Daftar Pengguna** | ![Figma List User](screenshots/FIGMA/ADMIN/Admin%20-%20List%20User.png) | ![Web List User](screenshots/WEB/ADMIN/Admin%20-%20List%20User.png) |
+## Laravel Sponsors
 
----
+We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
-## 🛠️ Panduan Instalasi & Menjalankan Projek
+### Premium Partners
 
-1. **Clone Repository**:
-   ```bash
-   git clone https://github.com/MuhHabibi21/USK-BookStore.git
-   cd USK-BookStore
-   ```
+- **[Vehikl](https://vehikl.com)**
+- **[Tighten Co.](https://tighten.co)**
+- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
+- **[64 Robots](https://64robots.com)**
+- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
+- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
+- **[Redberry](https://redberry.international/laravel-development)**
+- **[Active Logic](https://activelogic.com)**
 
-2. **Install Dependensi PHP**:
-   ```bash
-   composer install
-   ```
+## Contributing
 
-3. **Konfigurasi Environment**:
-   Salin `.env.example` menjadi `.env` lalu sesuaikan database:
-   ```env
-   DB_CONNECTION=mysql
-   DB_HOST=127.0.0.1
-   DB_PORT=3306
-   DB_DATABASE=db_bookstore
-   DB_USERNAME=root
-   DB_PASSWORD=
-   ```
+Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
 
-4. **Generate Application Key & Migrasi Database**:
-   ```bash
-   php artisan key:generate
-   php artisan migrate:fresh --seed
-   ```
+## Code of Conduct
 
-5. **Jalankan Server Lokal**:
-   ```bash
-   php artisan serve
-   ```
-   Akses aplikasi pada peramban: `http://127.0.0.1:8000`
+In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
 
----
-*Dibuat untuk pelaksanaan Uji Sertifikasi Kompetensi (USK) Rekayasa Perangkat Lunak / Web Developer.*
+## Security Vulnerabilities
+
+If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+
+## License
+
+The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).

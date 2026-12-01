@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'BookStore - Toko Buku Online Terpercaya')</title>
+    <title>@yield('title', 'Booklet - Toko Buku Online Terpercaya')</title>
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
@@ -205,6 +205,254 @@
                 font-size: 0.95rem !important;
             }
         }
+
+        :root {
+            --bs-primary: #176b45;
+            --bs-primary-rgb: 23, 107, 69;
+            --bs-success: #238653;
+            --bs-success-rgb: 35, 134, 83;
+            --bs-body-bg: #f5f8f5;
+            --bs-body-color: #20352a;
+            --bs-border-color: #dce8df;
+            --bs-link-color: #176b45;
+            --bs-link-hover-color: #104d32;
+            --bs-primary-bg-subtle: #e4f2e9;
+            --bs-primary-border-subtle: #c5e2ce;
+            --bs-primary-text-emphasis: #104d32;
+            --bs-success-bg-subtle: #e4f2e9;
+            --bs-success-border-subtle: #c5e2ce;
+            --bs-success-text-emphasis: #104d32;
+        }
+
+        body {
+            background: #f5f8f5;
+            color: #20352a;
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+            letter-spacing: -0.01em;
+        }
+
+        .bg-dark {
+            background-color: #123d2a !important;
+        }
+
+        .navbar.bg-primary {
+            background: linear-gradient(110deg, #155d3c, #1d754c) !important;
+            box-shadow: 0 8px 24px rgba(18, 61, 42, 0.13) !important;
+        }
+
+        .navbar-brand {
+            letter-spacing: -0.04em;
+        }
+
+        .navbar-brand .bi-book-half,
+        .navbar .text-warning {
+            color: #c8ef9b !important;
+        }
+
+        .navbar .btn-warning,
+        .navbar .btn-light {
+            --bs-btn-color: #155d3c;
+            --bs-btn-bg: #f4fbf2;
+            --bs-btn-border-color: #f4fbf2;
+            --bs-btn-hover-color: #104d32;
+            --bs-btn-hover-bg: #e5f3e5;
+            --bs-btn-hover-border-color: #e5f3e5;
+            color: #155d3c !important;
+            background-color: #f4fbf2 !important;
+            border-color: #f4fbf2 !important;
+        }
+
+        .navbar .nav-link {
+            border-radius: 0.65rem;
+            transition: background-color 0.18s ease, color 0.18s ease;
+        }
+
+        .navbar .nav-link:hover,
+        .navbar .nav-link.active {
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .navbar .input-group {
+            border-radius: 0.8rem;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(10, 40, 25, 0.12);
+        }
+
+        main {
+            padding-top: 1.75rem !important;
+            padding-bottom: 3rem !important;
+        }
+
+        .home-hero {
+            background:
+                radial-gradient(circle at 82% 18%, rgba(201, 239, 157, 0.22), transparent 28%),
+                linear-gradient(120deg, #145d3b 0%, #22764e 62%, #31825a 100%);
+            border-radius: 1.5rem !important;
+            box-shadow: 0 20px 45px rgba(21, 93, 60, 0.18) !important;
+        }
+
+        .home-hero .card-body {
+            padding: clamp(1.5rem, 4vw, 3.5rem) !important;
+        }
+
+        .home-hero h1 {
+            max-width: 680px;
+            letter-spacing: -0.045em;
+            line-height: 1.08;
+        }
+
+        .home-hero .badge {
+            background: rgba(242, 251, 233, 0.16) !important;
+            color: #e9f8d7 !important;
+            border: 1px solid rgba(233, 248, 215, 0.26);
+            border-radius: 50rem;
+        }
+
+        .book-wrapper,
+        .filter-sidebar,
+        .card {
+            border-color: #e0e9e2;
+            border-radius: 1rem;
+            box-shadow: 0 6px 20px rgba(28, 62, 42, 0.055);
+        }
+
+        .book-wrapper {
+            overflow: hidden;
+            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+        }
+
+        .book-wrapper:hover {
+            transform: translateY(-5px);
+            border-color: #b7d7c2;
+            box-shadow: 0 16px 34px rgba(28, 62, 42, 0.13);
+        }
+
+        .book-cover-container {
+            background: linear-gradient(145deg, #eaf3eb, #f5f8f5);
+        }
+
+        .filter-sidebar {
+            border-radius: 1rem;
+        }
+
+        .category-filter-item:hover {
+            background: #edf5ef;
+            color: #155d3c;
+        }
+
+        .category-filter-item.active {
+            background: #176b45;
+        }
+
+        .category-filter-item.active .badge,
+        .category-pill.active .badge {
+            color: #176b45 !important;
+        }
+
+        .category-pill {
+            border-color: #d6e4d9;
+        }
+
+        .category-pill:hover,
+        .category-pill.active {
+            background-color: #176b45;
+            border-color: #176b45;
+        }
+
+        .btn {
+            border-radius: 0.7rem;
+            font-weight: 600;
+            transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
+        }
+
+        .btn-primary {
+            --bs-btn-bg: #176b45;
+            --bs-btn-border-color: #176b45;
+            --bs-btn-hover-bg: #125638;
+            --bs-btn-hover-border-color: #125638;
+            --bs-btn-active-bg: #104d32;
+            --bs-btn-active-border-color: #104d32;
+            box-shadow: 0 4px 10px rgba(23, 107, 69, 0.13);
+        }
+
+        .btn-outline-primary {
+            --bs-btn-color: #176b45;
+            --bs-btn-border-color: #acd0b8;
+            --bs-btn-hover-bg: #176b45;
+            --bs-btn-hover-border-color: #176b45;
+        }
+
+        .btn-primary:hover,
+        .btn-success:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 7px 16px rgba(23, 107, 69, 0.18);
+        }
+
+        .form-control,
+        .form-select,
+        .input-group-text {
+            border-color: #d9e5dc;
+            border-radius: 0.7rem;
+        }
+
+        .input-group > .form-control,
+        .input-group > .form-select,
+        .input-group > .input-group-text,
+        .input-group > .btn {
+            border-radius: 0;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #6eae83;
+            box-shadow: 0 0 0 0.22rem rgba(35, 134, 83, 0.14);
+        }
+
+        .table > :not(caption) > * > * {
+            border-color: #e5ede7;
+        }
+
+        .table thead th {
+            color: #536b5b;
+            font-weight: 700;
+        }
+
+        .dropdown-menu,
+        .modal-content {
+            border: 1px solid #e0e9e2;
+            border-radius: 1rem;
+            box-shadow: 0 16px 40px rgba(28, 62, 42, 0.14);
+        }
+
+        .footer,
+        footer.bg-white {
+            background: #fff !important;
+            border-color: #e0e9e2 !important;
+        }
+
+        footer .text-dark {
+            color: #20352a !important;
+        }
+
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background: #155d3c;
+                border: 1px solid rgba(255, 255, 255, 0.12);
+                border-radius: 1rem;
+                box-shadow: 0 14px 28px rgba(10, 40, 25, 0.2);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                transition-duration: 0.01ms !important;
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+            }
+        }
     </style>
 </head>
 <body>
@@ -226,7 +474,7 @@
         <div class="container">
             <a class="navbar-brand d-flex align-items-center gap-2" href="{{ route('home') }}">
                 <i class="bi bi-book-half fs-3 text-warning"></i>
-                <span>BookStore</span>
+                <span>Booklet</span>
             </a>
 
             <!-- Search Form in Navbar -->
@@ -441,7 +689,7 @@
                 <div class="col-md-5">
                     <div class="d-flex align-items-center gap-2 mb-2">
                         <i class="bi bi-book-half fs-4 text-primary"></i>
-                        <span class="fs-5 fw-bold text-dark">BookStore</span>
+                        <span class="fs-5 fw-bold text-dark">Booklet</span>
                     </div>
                     <p class="mb-0">Platform Toko Buku Online lengkap dan terpercaya. Membantu mencerdaskan bangsa dengan kemudahan akses terhadap ribuan koleksi buku berkualitas.</p>
                 </div>
@@ -465,7 +713,7 @@
             </div>
             <hr class="my-3">
             <div class="text-center">
-                &copy; {{ date('Y') }} <strong>BookStore</strong>. Seluruh hak cipta dilindungi.
+                &copy; {{ date('Y') }} <strong>Booklet</strong>. Seluruh hak cipta dilindungi.
             </div>
         </div>
     </footer>
@@ -523,7 +771,7 @@
                     <i class="bi bi-door-open-fill text-danger fs-1 d-block mb-3"></i>
                     <h5 class="fw-bold text-dark mb-2">Ingin Keluar dari Akun?</h5>
                     <p class="text-muted mb-0">
-                        Apakah Anda yakin ingin keluar dari akun BookStore? Anda dapat masuk kembali kapan saja dengan username/email dan password Anda.
+                        Apakah Anda yakin ingin keluar dari akun Booklet? Anda dapat masuk kembali kapan saja dengan username/email dan password Anda.
                     </p>
                 </div>
                 <div class="modal-footer border-top-0 pt-0 justify-content-center pb-4">

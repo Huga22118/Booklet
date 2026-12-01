@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Admin Panel - BookStore')</title>
+    <title>@yield('title', 'Admin Panel - Booklet')</title>
     <!-- Bootstrap 5 CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <!-- Bootstrap Icons -->
@@ -34,6 +34,149 @@
             border: 1px solid #e2e8f0;
             border-radius: 0.5rem;
         }
+
+        :root {
+            --bs-primary: #176b45;
+            --bs-primary-rgb: 23, 107, 69;
+            --bs-success: #238653;
+            --bs-success-rgb: 35, 134, 83;
+            --bs-body-bg: #f5f8f5;
+            --bs-body-color: #20352a;
+            --bs-border-color: #dce8df;
+            --bs-primary-bg-subtle: #e4f2e9;
+            --bs-primary-border-subtle: #c5e2ce;
+            --bs-primary-text-emphasis: #104d32;
+        }
+
+        body {
+            background: #f5f8f5;
+            color: #20352a;
+            font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+            letter-spacing: -0.01em;
+        }
+
+        .navbar.bg-dark {
+            background: linear-gradient(110deg, #123d2a, #1d6543) !important;
+            box-shadow: 0 6px 20px rgba(18, 61, 42, 0.14);
+        }
+
+        .navbar-brand .text-warning,
+        .offcanvas-title.text-warning {
+            color: #c8ef9b !important;
+        }
+
+        .admin-sidebar {
+            position: sticky;
+            top: 56px;
+            height: calc(100vh - 56px);
+            overflow-y: auto;
+            border-right-color: #e0e9e2;
+        }
+
+        .admin-sidebar .nav-link {
+            color: #496052;
+            border-radius: 0.7rem;
+            padding: 0.72rem 0.85rem;
+            transition: background-color 0.18s ease, color 0.18s ease;
+        }
+
+        .admin-sidebar .nav-link:hover,
+        .admin-sidebar .nav-link.active {
+            color: #155d3c;
+            background: #eaf4ed;
+        }
+
+        .admin-sidebar .nav-link.active {
+            font-weight: 700;
+        }
+
+        .offcanvas.bg-dark {
+            color: #20352a !important;
+            background: #fff !important;
+        }
+
+        .offcanvas.bg-dark .text-white {
+            color: #496052 !important;
+        }
+
+        .offcanvas.bg-dark .text-secondary {
+            color: #718578 !important;
+        }
+
+        .offcanvas.bg-dark .border-secondary {
+            border-color: #e0e9e2 !important;
+        }
+
+        .offcanvas.bg-dark .btn-close-white {
+            filter: none;
+        }
+
+        .offcanvas.bg-dark .nav-link.bg-primary {
+            color: #fff !important;
+            background: #176b45 !important;
+        }
+
+        main.col-md-9 {
+            min-height: calc(100vh - 56px);
+        }
+
+        .card {
+            border-color: #e0e9e2;
+            border-radius: 1rem;
+            box-shadow: 0 6px 20px rgba(28, 62, 42, 0.055);
+        }
+
+        .card-header {
+            border-bottom-color: #e5ede7;
+            border-radius: 1rem 1rem 0 0 !important;
+        }
+
+        .btn {
+            border-radius: 0.7rem;
+            font-weight: 600;
+        }
+
+        .btn-primary {
+            --bs-btn-bg: #176b45;
+            --bs-btn-border-color: #176b45;
+            --bs-btn-hover-bg: #125638;
+            --bs-btn-hover-border-color: #125638;
+        }
+
+        .btn-outline-primary {
+            --bs-btn-color: #176b45;
+            --bs-btn-border-color: #acd0b8;
+            --bs-btn-hover-bg: #176b45;
+            --bs-btn-hover-border-color: #176b45;
+        }
+
+        .form-control,
+        .form-select {
+            border-color: #d9e5dc;
+            border-radius: 0.7rem;
+        }
+
+        .form-control:focus,
+        .form-select:focus {
+            border-color: #6eae83;
+            box-shadow: 0 0 0 0.22rem rgba(35, 134, 83, 0.14);
+        }
+
+        .table > :not(caption) > * > * {
+            border-color: #e5ede7;
+        }
+
+        .table thead th {
+            color: #536b5b;
+            font-weight: 700;
+        }
+
+        @media (max-width: 767.98px) {
+            main.col-md-9 {
+                min-height: calc(100vh - 56px);
+                padding-top: 1rem !important;
+            }
+        }
     </style>
 </head>
 <body>
@@ -48,7 +191,7 @@
 
                 <a class="navbar-brand fw-bold d-flex align-items-center gap-2 mb-0" href="{{ route('admin.dashboard') }}">
                     <i class="bi bi-shield-lock-fill text-warning"></i>
-                    <span class="d-none d-sm-inline">BookStore Admin</span>
+                    <span class="d-none d-sm-inline">Booklet Admin</span>
                     <span class="d-sm-none">Admin</span>
                 </a>
             </div>
@@ -71,7 +214,7 @@
     <div class="offcanvas offcanvas-start bg-dark text-white d-md-none" tabindex="-1" id="adminMobileSidebar" aria-labelledby="adminMobileSidebarLabel">
         <div class="offcanvas-header border-bottom border-secondary">
             <h5 class="offcanvas-title fw-bold text-warning" id="adminMobileSidebarLabel">
-                <i class="bi bi-shield-lock-fill me-2"></i> BookStore Admin
+                <i class="bi bi-shield-lock-fill me-2"></i> Booklet Admin
             </h5>
             <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
         </div>
@@ -233,7 +376,7 @@
                     <i class="bi bi-shield-lock-fill text-warning fs-1 d-block mb-3"></i>
                     <h5 class="fw-bold text-dark mb-2">Keluar dari Panel Admin?</h5>
                     <p class="text-muted mb-0">
-                        Apakah Anda yakin ingin mengakhiri sesi dan keluar dari panel administrator BookStore?
+                        Apakah Anda yakin ingin mengakhiri sesi dan keluar dari panel administrator Booklet?
                     </p>
                 </div>
                 <div class="modal-footer border-top-0 pt-0 justify-content-center pb-4">

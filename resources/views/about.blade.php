@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Tentang Kami (About Us) - BookStore')
+@section('title', 'Tentang Kami (About Us) - Booklet')
 
 @section('content')
 <div class="container py-4">
@@ -14,14 +14,14 @@
 
     <div class="row g-4 align-items-center mb-5">
         <div class="col-lg-7">
-            <span class="badge bg-primary-subtle text-primary px-3 py-2 mb-2 fw-semibold">Tentang BookStore</span>
+            <span class="badge bg-primary-subtle text-primary px-3 py-2 mb-2 fw-semibold">Tentang Booklet</span>
             <h2 class="fw-bold mb-3">Solusi Belanja Buku Terpercaya untuk Masa Depan Pendidikan & Literasi</h2>
-            <p class="text-secondary lead">BookStore hadir sebagai platform katalog dan pemesanan buku daring modern yang memudahkan pembaca, pelajar, serta akademisi mendapatkan literatur berkualitas dari berbagai penerbit terkemuka di Indonesia.</p>
+            <p class="text-secondary lead">Booklet hadir sebagai platform katalog dan pemesanan buku daring modern yang memudahkan pembaca, pelajar, serta akademisi mendapatkan literatur berkualitas dari berbagai penerbit terkemuka di Indonesia.</p>
             <p class="text-secondary">Kami berkomitmen untuk menyediakan koleksi buku lengkap mulai dari buku pemrograman & teknologi, sains, sastra fiksi, bisnis ekonomi, hingga buku pengembangan kepribadian dengan sistem pemesanan yang mudah, aman, dan metode pembayaran transparan.</p>
         </div>
         <div class="col-lg-5">
             <div class="card bg-primary text-white border-0 shadow p-4 rounded-4">
-                <h4 class="fw-bold mb-3"><i class="bi bi-star-fill text-warning me-2"></i> Kenapa Memilih BookStore?</h4>
+                <h4 class="fw-bold mb-3"><i class="bi bi-star-fill text-warning me-2"></i> Kenapa Memilih Booklet?</h4>
                 <p class="small opacity-75 mb-3">Kami selalu mengutamakan kepuasan pecinta buku dengan menghadirkan pengalaman belanja online yang nyaman, cepat, dan amanah.</p>
                 <ul class="list-unstyled small mb-0">
                     <li class="mb-2"><i class="bi bi-check2-circle text-warning me-2"></i> <strong>100% Buku Asli:</strong> Seluruh produk dipasok langsung dari penerbit resmi nasional dan internasional.</li>
